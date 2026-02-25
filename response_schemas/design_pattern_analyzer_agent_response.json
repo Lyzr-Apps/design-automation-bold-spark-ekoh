@@ -1,0 +1,124 @@
+{
+  "agent_name": "Design Pattern Analyzer Agent",
+  "agent_id": "699ebd57dface63cd8b1d74c",
+  "description": "Analyzes uploaded design files (images, screenshots, PDFs) to identify and extract recurring design patterns including spacing systems, typography scales, color palettes, component types, layout grids, and visual hierarchy rules. Outputs a structured pattern report for designer review.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "spacing_system": {
+      "base_unit": "string",
+      "common_values": [
+        "string"
+      ],
+      "notes": "string"
+    },
+    "typography_scale": [
+      {
+        "level": "string",
+        "font_family": "string",
+        "font_size": "string",
+        "font_weight": "string",
+        "line_height": "string",
+        "usage": "string"
+      }
+    ],
+    "color_palette": [
+      {
+        "name": "string",
+        "hex": "string",
+        "category": "string",
+        "usage": "string"
+      }
+    ],
+    "component_inventory": [
+      {
+        "name": "string",
+        "variants": [
+          "string"
+        ],
+        "count": "number",
+        "description": "string"
+      }
+    ],
+    "layout_grid": {
+      "columns": "string",
+      "gutter": "string",
+      "margin": "string",
+      "breakpoints": [
+        "string"
+      ],
+      "notes": "string"
+    },
+    "recurring_elements": [
+      {
+        "element": "string",
+        "pattern": "string",
+        "frequency": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "spacing_system": {
+      "base_unit": "sample string",
+      "common_values": [
+        "sample string"
+      ],
+      "notes": "sample string"
+    },
+    "typography_scale": [
+      {
+        "level": "sample string",
+        "font_family": "sample string",
+        "font_size": "sample string",
+        "font_weight": "sample string",
+        "line_height": "sample string",
+        "usage": "sample string"
+      }
+    ],
+    "color_palette": [
+      {
+        "name": "sample string",
+        "hex": "sample string",
+        "category": "sample string",
+        "usage": "sample string"
+      }
+    ],
+    "component_inventory": [
+      {
+        "name": "sample string",
+        "variants": [
+          "sample string"
+        ],
+        "count": 0,
+        "description": "sample string"
+      }
+    ],
+    "layout_grid": {
+      "columns": "sample string",
+      "gutter": "sample string",
+      "margin": "sample string",
+      "breakpoints": [
+        "sample string"
+      ],
+      "notes": "sample string"
+    },
+    "recurring_elements": [
+      {
+        "element": "sample string",
+        "pattern": "sample string",
+        "frequency": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

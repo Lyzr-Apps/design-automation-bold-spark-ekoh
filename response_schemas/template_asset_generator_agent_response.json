@@ -1,0 +1,116 @@
+{
+  "agent_name": "Template & Asset Generator Agent",
+  "agent_id": "699ebd58dd80cdb173d3da3b",
+  "description": "Takes confirmed pattern analysis and generates comprehensive deliverables: Figma component library specifications, design system documentation with usage guidelines, code-ready CSS/token specifications, and style variable definitions. Produces detailed, structured output ready for implementation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "documentation": {
+      "title": "string",
+      "principles": [
+        "string"
+      ],
+      "color_guidelines": "string",
+      "typography_guidelines": "string",
+      "spacing_guidelines": "string",
+      "component_guidelines": "string",
+      "accessibility_notes": "string"
+    },
+    "component_library": [
+      {
+        "name": "string",
+        "category": "string",
+        "description": "string",
+        "variants": [
+          "string"
+        ],
+        "states": [
+          "string"
+        ],
+        "properties": [
+          {
+            "name": "string",
+            "type": "string",
+            "default_value": "string",
+            "description": "string"
+          }
+        ],
+        "usage_guidelines": "string"
+      }
+    ],
+    "code_specs": {
+      "css_variables": "string",
+      "utility_classes": "string",
+      "component_css": "string",
+      "media_queries": "string"
+    },
+    "style_tokens": {
+      "colors": "string",
+      "typography": "string",
+      "spacing": "string",
+      "borders": "string",
+      "shadows": "string",
+      "breakpoints": "string"
+    },
+    "summary": "string"
+  },
+  "example_response": {
+    "documentation": {
+      "title": "sample string",
+      "principles": [
+        "sample string"
+      ],
+      "color_guidelines": "sample string",
+      "typography_guidelines": "sample string",
+      "spacing_guidelines": "sample string",
+      "component_guidelines": "sample string",
+      "accessibility_notes": "sample string"
+    },
+    "component_library": [
+      {
+        "name": "sample string",
+        "category": "sample string",
+        "description": "sample string",
+        "variants": [
+          "sample string"
+        ],
+        "states": [
+          "sample string"
+        ],
+        "properties": [
+          {
+            "name": "sample string",
+            "type": "sample string",
+            "default_value": "sample string",
+            "description": "sample string"
+          }
+        ],
+        "usage_guidelines": "sample string"
+      }
+    ],
+    "code_specs": {
+      "css_variables": "sample string",
+      "utility_classes": "sample string",
+      "component_css": "sample string",
+      "media_queries": "sample string"
+    },
+    "style_tokens": {
+      "colors": "sample string",
+      "typography": "sample string",
+      "spacing": "sample string",
+      "borders": "sample string",
+      "shadows": "sample string",
+      "breakpoints": "sample string"
+    },
+    "summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

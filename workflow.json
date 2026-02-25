@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Designer Uploads",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "pattern_analyzer_agent",
+      "type": "Agent",
+      "label": "Design Pattern Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699ebd57dface63cd8b1d74c"
+    },
+    {
+      "id": "template_generator_agent",
+      "type": "Agent",
+      "label": "Template & Asset Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699ebd58dd80cdb173d3da3b"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Design Assets Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "pattern_analyzer_agent"
+    },
+    {
+      "source": "pattern_analyzer_agent",
+      "target": "template_generator_agent"
+    },
+    {
+      "source": "template_generator_agent",
+      "target": "output_node"
+    }
+  ]
+}

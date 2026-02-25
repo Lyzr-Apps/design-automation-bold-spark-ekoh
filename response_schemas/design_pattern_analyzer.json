@@ -1,0 +1,84 @@
+{
+  "agent_name": "Design Pattern Analyzer Agent",
+  "agent_id": "699ebd57dface63cd8b1d74c",
+  "description": "Analyzes uploaded design files (images, screenshots, PDFs) to identify and extract recurring design patterns including spacing systems, typography scales, color palettes, component types, layout grids, and visual hierarchy rules. Outputs a structured pattern report for designer review.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "spacing_system": {
+      "type": "object",
+      "properties": {
+        "base_unit": { "type": "string" },
+        "common_values": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      },
+      "required": ["base_unit", "common_values", "notes"]
+    },
+    "typography_scale": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level": { "type": "string" },
+          "font_family": { "type": "string" },
+          "font_size": { "type": "string" },
+          "font_weight": { "type": "string" },
+          "line_height": { "type": "string" },
+          "usage": { "type": "string" }
+        },
+        "required": ["level", "font_family", "font_size", "font_weight", "line_height", "usage"]
+      }
+    },
+    "color_palette": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "hex": { "type": "string" },
+          "category": { "type": "string" },
+          "usage": { "type": "string" }
+        },
+        "required": ["name", "hex", "category", "usage"]
+      }
+    },
+    "component_inventory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "variants": { "type": "array", "items": { "type": "string" } },
+          "count": { "type": "number" },
+          "description": { "type": "string" }
+        },
+        "required": ["name", "variants", "count", "description"]
+      }
+    },
+    "layout_grid": {
+      "type": "object",
+      "properties": {
+        "columns": { "type": "string" },
+        "gutter": { "type": "string" },
+        "margin": { "type": "string" },
+        "breakpoints": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "string" }
+      },
+      "required": ["columns", "gutter", "margin", "breakpoints", "notes"]
+    },
+    "recurring_elements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "element": { "type": "string" },
+          "pattern": { "type": "string" },
+          "frequency": { "type": "string" }
+        },
+        "required": ["element", "pattern", "frequency"]
+      }
+    },
+    "summary": { "type": "string" }
+  }
+}

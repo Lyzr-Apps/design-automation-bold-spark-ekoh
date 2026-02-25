@@ -1,0 +1,74 @@
+{
+  "agent_name": "Template & Asset Generator Agent",
+  "agent_id": "699ebd58dd80cdb173d3da3b",
+  "description": "Takes confirmed pattern analysis and generates comprehensive deliverables: Figma component library specifications, design system documentation with usage guidelines, code-ready CSS/token specifications, and style variable definitions. Produces detailed, structured output ready for implementation.",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "schema": {
+    "documentation": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "principles": { "type": "array", "items": { "type": "string" } },
+        "color_guidelines": { "type": "string" },
+        "typography_guidelines": { "type": "string" },
+        "spacing_guidelines": { "type": "string" },
+        "component_guidelines": { "type": "string" },
+        "accessibility_notes": { "type": "string" }
+      },
+      "required": ["title", "principles", "color_guidelines", "typography_guidelines", "spacing_guidelines", "component_guidelines", "accessibility_notes"]
+    },
+    "component_library": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "category": { "type": "string" },
+          "description": { "type": "string" },
+          "variants": { "type": "array", "items": { "type": "string" } },
+          "states": { "type": "array", "items": { "type": "string" } },
+          "properties": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "type": { "type": "string" },
+                "default_value": { "type": "string" },
+                "description": { "type": "string" }
+              },
+              "required": ["name", "type", "default_value", "description"]
+            }
+          },
+          "usage_guidelines": { "type": "string" }
+        },
+        "required": ["name", "category", "description", "variants", "states", "properties", "usage_guidelines"]
+      }
+    },
+    "code_specs": {
+      "type": "object",
+      "properties": {
+        "css_variables": { "type": "string" },
+        "utility_classes": { "type": "string" },
+        "component_css": { "type": "string" },
+        "media_queries": { "type": "string" }
+      },
+      "required": ["css_variables", "utility_classes", "component_css", "media_queries"]
+    },
+    "style_tokens": {
+      "type": "object",
+      "properties": {
+        "colors": { "type": "string" },
+        "typography": { "type": "string" },
+        "spacing": { "type": "string" },
+        "borders": { "type": "string" },
+        "shadows": { "type": "string" },
+        "breakpoints": { "type": "string" }
+      },
+      "required": ["colors", "typography", "spacing", "borders", "shadows", "breakpoints"]
+    },
+    "summary": { "type": "string" }
+  }
+}
